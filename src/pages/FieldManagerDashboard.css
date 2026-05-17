@@ -1,0 +1,192 @@
+.fm-dashboard {
+  min-height: 100vh;
+  background-color: #f5f6fa;
+}
+
+.fm-header {
+  background: linear-gradient(135deg, #1a472a, #40916c);
+  color: white;
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.fm-header h1 {
+  font-size: 24px;
+  margin: 0;
+}
+
+.fm-header p {
+  margin: 5px 0 0;
+  opacity: 0.8;
+  font-size: 14px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 14px;
+}
+
+.logout-btn {
+  background: rgba(255,255,255,0.2);
+  color: white;
+  border: 1px solid white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.logout-btn:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+.fm-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 30px;
+}
+
+.fm-stat-card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  border-left: 5px solid #40916c;
+}
+
+.fm-stat-card h3 {
+  color: #7f8c8d;
+  font-size: 14px;
+  margin: 0 0 10px;
+}
+
+.fm-stat-card p {
+  color: #1a472a;
+  font-size: 36px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.fm-tabs {
+  display: flex;
+  gap: 10px;
+  padding: 0 30px;
+  margin-bottom: 20px;
+}
+
+.fm-tab-btn {
+  padding: 10px 25px;
+  border: 2px solid #40916c;
+  background: white;
+  color: #40916c;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.fm-tab-btn.active {
+  background: #40916c;
+  color: white;
+}
+
+.fm-table-container {
+  background: white;
+  margin: 0 30px;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.fm-table-container h2 {
+  color: #1a472a;
+  margin-bottom: 20px;
+}
+
+.fm-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.fm-table th {
+  background: #f5f6fa;
+  padding: 12px 15px;
+  text-align: left;
+  color: #7f8c8d;
+  font-size: 13px;
+}
+
+.fm-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #f5f6fa;
+  font-size: 14px;
+  color: #2c3e50;
+}
+
+.status-badge {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status-badge.completed {
+  background: #d4edda;
+  color: #1a472a;
+}
+
+.status-badge.in-progress {
+  background: #cce5ff;
+  color: #004085;
+}
+
+.status-badge.pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.status-badge.sufficient {
+  background: #d4edda;
+  color: #1a472a;
+}
+
+.status-badge.low {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.priority-badge {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.priority-badge.high {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.priority-badge.medium {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.priority-badge.low {
+  background: #d4edda;
+  color: #1a472a;
+}
+
+.status-select {
+  padding: 5px 10px;
+  border: 1px solid #e0e0e0;
+  border-radius: 5px;
+  font-size: 13px;
+  cursor: pointer;
+}
